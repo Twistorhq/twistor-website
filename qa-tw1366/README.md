@@ -29,6 +29,31 @@ the TW-1364 isometric pattern. The page's captions track element finds no
 All 8: h264, 1920x1080, exact frame counts at 30 fps, full decode PASS
 (-xerror clean), audio NONE (stated, not hidden). Durations in the table.
 
+## Audio pass (VO mux, founder word Nov 25: "Voice them first, then merge")
+Nia Baker voiced all eight films (Nia B, one narrator, local Chatterbox,
+loudness matched to -16 LUFS; scripts and TAKE-LOG in
+twistor-lab/projects/tw1366-iso-demos/vo/). Mux: video stream copied
+untouched, WAV re-encoded to AAC at a 128k target (speech lands under the
+ceiling). The behavior note above is superseded: the films now carry
+narration again, spoken over the same caption beats.
+
+| slot | streams | duration | audio codec | audio bitrate | decode |
+|---|---|---|---|---|---|
+| trades | h264 video + aac audio | 128.0s | AAC LC 48 kHz stereo | 102.1 kbps | PASS (-xerror clean) |
+| social | h264 video + aac audio | 118.0s | AAC LC 48 kHz stereo | 98.3 kbps | PASS (-xerror clean) |
+| tori | h264 video + aac audio | 128.0s | AAC LC 48 kHz stereo | 93.7 kbps | PASS (-xerror clean) |
+| clips | h264 video + aac audio | 126.0s | AAC LC 48 kHz stereo | 99.1 kbps | PASS (-xerror clean) |
+| 4szns | h264 video + aac audio | 118.0s | AAC LC 48 kHz stereo | 96.6 kbps | PASS (-xerror clean) |
+| our-lgcy | h264 video + aac audio | 130.0s | AAC LC 48 kHz stereo | 95.9 kbps | PASS (-xerror clean) |
+| data | h264 video + aac audio | 118.0s | AAC LC 48 kHz stereo | 92.4 kbps | PASS (-xerror clean) |
+| cinematic | h264 video + aac audio | 124.0s | AAC LC 48 kHz stereo | 96.6 kbps | PASS (-xerror clean) |
+
+Durations are identical to the silent films (the WAVs were cut to the
+exact film lengths), video bitrates and frames are unchanged (stream
+copy, verified by probe), and the diff stays media-only: the same eight
+public/demos/<slug>.mp4 paths, index.astro untouched, preload="none"
+still on the demo video element.
+
 ## Evidence in this folder
 - before/<slug>.jpg: frame at 45s from each OLD film.
 - after/<slug>-45s.png: frame at 45s from each NEW film.
