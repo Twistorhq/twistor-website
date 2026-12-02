@@ -1,0 +1,7 @@
+# twistor.co
+# Internal surfaces (/demo/, /surfaces/) and the prelaunch /trades/ page carry
+# their own noindex tags; they stay crawlable so search engines can read them.
+User-agent: *
+Allow: /
+
+Sitemap: https://twistor.co/sitemap.xml
