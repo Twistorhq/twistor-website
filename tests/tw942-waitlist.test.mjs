@@ -186,6 +186,13 @@ if (fs.existsSync(corePath)) {
       ok('duplicate response branch is exercised over the handler',
         fetchCalls.length === 2 && status.attrs['data-state'] === 'ok' &&
         status.textContent.toLowerCase().includes('already on the launch list'));
+      // On the static twistor.co host there is no /api/waitlist, so the
+      // handler must hand off to social.twistor.co and post nothing.
+      fakeWindow.location.hostname = 'twistor.co';
+      await submitHandler(event);
+      ok('static twistor.co host hands off to social.twistor.co without a fetch',
+        fetchCalls.length === 2 && fakeWindow.location.href === 'https://social.twistor.co/#join' &&
+        status.textContent.includes('Nothing was stored here'));
     }
   }
 }
