@@ -505,6 +505,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       // server at deploy time (Justynn's separate TW-737 deploy words).
       (function () {
         var CONSENT_TEXT = "I agree that Twistor may contact me by email and by phone (call or text) at the email and phone number I provide, with Twistor Social launch news. Message and data rates may apply. Joining this list is not an account and it is not verification.";
+        var STATIC_HOSTS = ['twistor.co', 'www.twistor.co'];
+        var SOCIAL_JOIN_URL = 'https://social.twistor.co/#join';
         var forms = document.querySelectorAll('.waitlist-form');
         forms.forEach(function (form) {
           form.addEventListener('submit', function (event) {
@@ -532,6 +534,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             }
             if (!consentInput.checked) {
               fail('Please check the consent box so we can contact you about launch news.', consentInput);
+              return;
+            }
+            // twistor.co is a static GitHub Pages host with no
+            // /api/waitlist, so a POST there always fails. On that host,
+            // send the visitor to social.twistor.co, where the waitlist
+            // server runs, instead of showing a failure every time.
+            var host = (window.location && window.location.hostname) || '';
+            if (STATIC_HOSTS.indexOf(host) !== -1) {
+              status.textContent = 'Taking you to social.twistor.co, where the launch list lives. Nothing was stored here.';
+              status.setAttribute('data-state', 'ok');
+              window.location.href = SOCIAL_JOIN_URL;
               return;
             }
             if (button) button.disabled = true;
