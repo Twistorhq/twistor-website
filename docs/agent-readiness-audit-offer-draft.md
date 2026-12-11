@@ -20,19 +20,19 @@ exactly that surface and hands you the fix list ranked by impact.
 
 ### What we check
 
-- llms.txt at your root: present, accurate, current.
-- Agent card at /.well-known/agent-card.json: valid, and honest about
-  whether an agent endpoint exists.
-- robots.txt posture: AI search and user agents acting for a person
-  welcomed on public pages, training crawlers answered explicitly.
-- Sitemap present and consistent with your real pages.
+- llms.txt at your root: present, with name, summary, and sections
+  linking the real public pages.
+- Agent card at /.well-known/agent-card.json: valid JSON naming the
+  site, description, URL, version, capabilities, and skills.
+- robots.txt posture: explicit for AI search and user agents versus
+  training crawlers.
+- Structured data (JSON-LD) on the home page.
+- sitemap.xml present and referenced from robots.txt.
 - Public pages readable without JavaScript execution.
-- Titles, descriptions, and structured data that match what a human
-  sees. No hidden text written only for machines.
-- Offers with real pricing and an exact next step an agent can hand
-  its human: contact path, booking path, who each offer fits.
-- Demo, sample, and not-yet-live content labeled as such everywhere
-  an agent can read it.
+- The site served over HTTPS.
+
+That is the full checker list. It does not judge metadata accuracy,
+contact paths, or demo labeling; those stay human review.
 
 ### What we will never do
 
@@ -43,14 +43,15 @@ agents and people reading the same true page.
 
 ### Proof
 
-Twistor runs this exact front door on its own properties:
-twistor.co, ourlgcy.family, and social.twistor.co each carry an
-llms.txt, an agent card, an explicit robots posture, and offers with
-pricing in plain sight. We audit you against the standard we ship.
+This front door is built for Twistor's own properties (twistor.co,
+ourlgcy.family, social.twistor.co) and publishes with their deploys;
+until each deploy lands, that property's llms.txt is not live. We
+audit you against the standard we ship, and the proof line only
+claims a property once its front door is actually serving.
 
 ### Price and next step
 
-$750 fixed. You get the scored audit and the ranked fix list. Fixes
+$750 fixed (proposed, pending founder approval). You get the scored audit and the ranked fix list. Fixes
 can ride the Visibility Fix lane where they fit.
 
 Email holla@twistor.co with subject "Agent-Readiness Audit". A human
