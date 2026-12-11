@@ -35,7 +35,9 @@ for (const bot of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) {
   assert.ok(robots.includes(`User-agent: ${bot}`), `robots answers ${bot}`);
 }
 assert.ok(robots.includes('Sitemap: https://twistor.co/sitemap.xml'), 'robots names sitemap');
-assert.ok(read('sitemap.xml').includes('https://twistor.co/llms.txt'), 'sitemap lists llms.txt');
+assert.ok(read('sitemap.xml').includes('<loc>https://twistor.co/</loc>'), 'sitemap lists homepage');
+// llms.txt discovery is by convention plus the robots.txt header comment;
+// the SEO sitemap on main lists indexable pages only (TW-1849 merge).
 
 const home = fs.readFileSync(path.join(__dirname, '..', 'src/pages/index.astro'), 'utf8');
 assert.ok(home.includes('application/ld+json'), 'homepage JSON-LD');

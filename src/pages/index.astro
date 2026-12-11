@@ -142,6 +142,29 @@ const products: Product[] = [
       content="Twistor builds practical software: a front office for home service shops, sports analytics, a living family archive, data products, and product films. Every product on this page links to the real thing."
     />
     <meta property="og:url" content="https://twistor.co/" />
+    <link rel="canonical" href="https://twistor.co/" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://twistor.co/#organization',
+          name: 'Twistor',
+          legalName: 'Twistor Holdings LLC',
+          url: 'https://twistor.co/',
+          logo: 'https://twistor.co/logo-mark.webp',
+          email: 'holla@twistor.co',
+          address: { '@type': 'PostalAddress', addressLocality: 'Denver', addressRegion: 'CO', addressCountry: 'US' },
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://twistor.co/#website',
+          url: 'https://twistor.co/',
+          name: 'Twistor',
+          publisher: { '@id': 'https://twistor.co/#organization' },
+        },
+      ],
+    })} />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Twistor | Software that does the work" />
@@ -150,7 +173,6 @@ const products: Product[] = [
       content="Twistor builds practical software: a front office for home service shops, sports analytics, a living family archive, data products, and product films. Every product on this page links to the real thing."
     />
     <title>Twistor | Software that does the work</title>
-    <script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://twistor.co/#org","name":"Twistor","legalName":"Twistor Holdings LLC","url":"https://twistor.co/","logo":"https://twistor.co/logo-mark.webp","email":"holla@twistor.co","address":{"@type":"PostalAddress","addressLocality":"Denver","addressRegion":"CO","addressCountry":"US"}},{"@type":"WebSite","@id":"https://twistor.co/#website","name":"Twistor","url":"https://twistor.co/","publisher":{"@id":"https://twistor.co/#org"}}]})} />
     <meta
       name="description"
       content="Twistor builds practical software: a front office for home service shops, sports analytics, a living family archive, data products, and product films. Every product on this page links to the real thing."
