@@ -55,6 +55,16 @@ Implementation approach: draft one section; review its copy; revise; review
 visuals/behavior; record approval with evidence; then proceed. An approval for one
 section is not approval for the entire page or deployment.
 
+## Iteration 04 draft: early access by email (December 11, 2026)
+
+Owner asked for a working Trades signup path. This draft opens both
+audience panels with a mailto link to holla@twistor.co (subjects
+"Twistor Trades early access" and "Twistor Trades provider access").
+The page itself still has no form, script, storage or network call, so
+the activation boundaries below still hold. The copy is a draft for
+owner review, not approved copy, and the twistortrades.co mirror does
+not change until it is rebuilt from this source.
+
 ## Activation boundaries
 
 Domain ownership, hosting target and DNS are not verified. Signup storage and
