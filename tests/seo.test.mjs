@@ -21,7 +21,10 @@ function sourceFor(url) {
 test('robots.txt allows crawling and points at the sitemap', () => {
   const robots = read('public/robots.txt');
   assert.match(robots, /User-agent: \*/);
-  assert.doesNotMatch(robots, /^Disallow: \/\s*$/m);
+  // No blanket disallow. Targeted Disallow for training crawlers
+  // (GPTBot, ClaudeBot, Google-Extended, CCBot) is the founder-approved
+  // agent posture from TW-1849; AI search/user agents stay welcome.
+  assert.doesNotMatch(robots, /User-agent: \*\s*\nDisallow: \//);
   assert.match(robots, new RegExp(`Sitemap: ${SITE}sitemap.xml`));
 });
 

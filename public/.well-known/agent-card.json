@@ -1,0 +1,60 @@
+{
+  "capabilities": {
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "description": "Twistor is a software company in Denver, Colorado. It builds the front office for home service shops, analytics for school sports, a living archive for families, and data products with lineage you can audit. This card is informational: there is no public agent endpoint, API, or MCP server on twistor.co today. Read https://twistor.co/llms.txt for what is live and where the real pages live. Human contact: holla@twistor.co. Prepared by Twistor Holdings LLC.",
+  "documentationUrl": "https://twistor.co/llms.txt",
+  "name": "Twistor",
+  "protocolVersion": "0.3.0",
+  "provider": {
+    "organization": "Twistor Holdings LLC",
+    "url": "https://twistor.co/"
+  },
+  "skills": [
+    {
+      "description": "Agents may read the public pages listed in llms.txt and report product status and pricing exactly as those pages state them. No form submission, account creation, or sign-in.",
+      "id": "read-public-pages",
+      "name": "Read public product pages",
+      "tags": [
+        "public",
+        "read-only",
+        "product-information"
+      ]
+    },
+    {
+      "description": "Read https://twistor.co/offers.json for the canonical catalog: Agent-Readiness Audit $750 fixed, Visibility Fix $350 in 48 hours, Trades Money-Leak Audit $500 credited, Paid Ads Audit $750, AI-Built App Security Audit $750 to $1,500, Private Document Search $1,500 to $2,500, Twistor Trades $299/$499 a month, Tori $49 to $99 a month. To buy or book, email holla@twistor.co with the offer name in the subject. A human replies.",
+      "id": "offers-and-next-step",
+      "name": "Offers, pricing, and next step",
+      "tags": [
+        "offers",
+        "pricing",
+        "buy"
+      ]
+    }
+  ],
+  "url": "https://twistor.co/",
+  "version": "1.0.0",
+  "x-twistor": {
+    "agentEndpoint": null,
+    "checkerVerifies": [
+      "llms.txt present with name, summary, and linked sections",
+      "agent card valid JSON with name, description, url, version, capabilities, skills",
+      "robots.txt explicit AI search/user agent versus training crawler posture",
+      "JSON-LD structured data on the home page",
+      "sitemap.xml present and referenced from robots.txt",
+      "public pages readable without JavaScript execution",
+      "site served over HTTPS"
+    ],
+    "contactEmail": "holla@twistor.co",
+    "lastVerified": "2026-12-11",
+    "offersUrl": "https://twistor.co/offers.json"
+  }
+}

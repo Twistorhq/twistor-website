@@ -1,6 +1,36 @@
 # twistor.co
-# Internal surfaces (/demo/, /surfaces/) and the prelaunch /trades/ page carry
-# their own noindex tags; they stay crawlable so search engines can read them.
+# Prepared by Twistor Holdings LLC. Agent front door: /llms.txt and
+# /.well-known/agent-card.json. Offers: /offers.json.
+# Internal surfaces (/demo/, /surfaces/) and the prelaunch /trades/ page
+# carry their own noindex tags; they stay crawlable so search engines
+# can read them.
+# Posture: AI search and user agents acting for a person are welcome to
+# read the public pages. Training crawlers are not.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
 User-agent: *
 Allow: /
 
