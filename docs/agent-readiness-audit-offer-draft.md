@@ -2,8 +2,10 @@
 
 Prepared by Twistor Holdings LLC
 
-Status: DRAFT ONLY. Not routed, not published. Nothing here goes live
-without Justynn's exact approval, including the proposed $750 price.
+Status: DRAFT ONLY. Not routed, not published as a page. The $750 price
+was approved by the founder Dec 11, 2026 (TW-1849) and is live in
+llms.txt, the agent card, and offers.json; this page draft still
+needs its own publish word.
 Ticket TW-1849, Dec 11, 2026. Sits beside the Visibility Fix ($350,
 48 hours) and the GEO lane in the existing offer ladder. Canonical
 offer data: public/offers.json, mirrored in llms.txt, the agent card,
@@ -51,7 +53,7 @@ claims a property once its front door is actually serving.
 
 ### Price and next step
 
-$750 fixed (proposed, pending founder approval). You get the scored audit and the ranked fix list. Fixes
+$750 fixed. You get the scored audit and the ranked fix list. Fixes
 can ride the Visibility Fix lane where they fit.
 
 Email holla@twistor.co with subject "Agent-Readiness Audit". A human
